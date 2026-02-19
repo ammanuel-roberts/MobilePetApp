@@ -1,4 +1,4 @@
-# hello_app
+# MobilePetApp
 
 A new Flutter project.
 
